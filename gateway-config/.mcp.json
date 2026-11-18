@@ -1,0 +1,42 @@
+{
+  "mcpServers": {
+    "databricks-dbsql": {
+      "type": "stdio",
+      "command": "/Users/yougasundarpanneerselvam/.local/bin/ug",
+      "args": [
+        "mcp-proxy",
+        "--url",
+        "https://dbc-49e235cf-e9db.cloud.databricks.com/ai-gateway/mcp-services/system.ai.dbsql?o=885014237297240",
+        "--profile",
+        "DEFAULT"
+      ],
+      "env": {}
+    },
+    "databricks-github": {
+      "type": "stdio",
+      "command": "/Users/yougasundarpanneerselvam/.local/bin/ug",
+      "args": [
+        "mcp-proxy",
+        "--url",
+        "https://dbc-49e235cf-e9db.cloud.databricks.com/ai-gateway/mcp-services/system.ai.github?o=885014237297240",
+        "--profile",
+        "DEFAULT"
+      ],
+      "env": {}
+    },
+    "databricks-ops-app": {
+      "type": "stdio",
+      "command": "/Users/yougasundarpanneerselvam/.local/bin/ug",
+      "args": [
+        "mcp-proxy",
+        "--url",
+        "https://databricks-ops-885014237297240.aws.databricksapps.com/mcp",
+        "--host",
+        "https://dbc-49e235cf-e9db.cloud.databricks.com",
+        "--profile",
+        "DEFAULT"
+      ],
+      "env": {}
+    }
+  }
+}

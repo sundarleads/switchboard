@@ -1,0 +1,3 @@
+# Copy of ~/.codex/databricks.config.toml (the Codex profile file). Used by: codex --profile databricks
+model = "gpt-5.4-mini"
+model_provider = "databricks"

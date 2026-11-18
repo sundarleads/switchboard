@@ -1,0 +1,8 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://<workspace-host>/ai-gateway/anthropic",
+    "ANTHROPIC_MODEL": "claude-opus-5-5",
+    "ANTHROPIC_CUSTOM_HEADERS": "Databricks-Model-Provider-Service: <your-provider-service>\nX-Databricks-AI-Gateway-Token: <your-gateway-token>",
+    "CLAUDE_CODE_USE_GATEWAY": "1"
+  }
+}

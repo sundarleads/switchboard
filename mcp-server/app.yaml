@@ -1,0 +1,1 @@
+command: ["python", "databricks_ops_server.py"]

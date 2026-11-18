@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "databricks-skill-registry": {
+      "type": "stdio",
+      "command": "ucode",
+      "args": [
+        "mcp-proxy",
+        "--url",
+        "https://dbc-49e235cf-e9db.cloud.databricks.com/ai-gateway/skills/?schema=skills.team_standards",
+        "--profile",
+        "DEFAULT"
+      ],
+      "env": {}
+    }
+  }
+}

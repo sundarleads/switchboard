@@ -1,0 +1,19 @@
+# Part 1: add these lines to the END of ~/.codex/config.toml.
+# Part 2: the profile is its own file, ~/.codex/databricks.config.toml (Codex 0.134 and later). See codex-databricks.config.toml.
+# Then run: codex --profile databricks
+# Based on the "Or set up manually" block on the provider page, with two changes:
+#   1. --profile DEFAULT instead of --host (two CLI profiles share the host; --host opens a picker and fails)
+#   2. a named profile, so the normal Codex set-up does not change
+# No token is stored. Codex runs the auth command and gets a fresh token every 15 minutes.
+
+[model_providers.databricks]
+name = "Databricks Model Provider Service"
+base_url = "https://dbc-49e235cf-e9db.cloud.databricks.com/ai-gateway/codex/v1"
+wire_api = "responses"
+http_headers = { "Databricks-Model-Provider-Service" = "system_org_catalog.external_language_models.personal-openai-gpt-5-4-mini" }
+
+[model_providers.databricks.auth]
+command = "sh"
+args = ["-c", "databricks auth token --profile DEFAULT --output json | jq -r '.access_token'"]
+timeout_ms = 5000
+refresh_interval_ms = 900000

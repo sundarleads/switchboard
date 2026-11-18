@@ -1,0 +1,8 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://<workspace-host>/ai-gateway/anthropic",
+    "ANTHROPIC_MODEL": "system_org_catalog.external_language_models.anthropic-chatmodel-service",
+    "CLAUDE_CODE_API_KEY_HELPER_TTL_MS": "900000"
+  },
+  "apiKeyHelper": "sh -c \"databricks auth token --profile DEFAULT --output json | jq -r .access_token\""
+}
